@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class CountdownTimer {
+
+    public static void main(String[] args) throws InterruptedException {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Enter the countdown time in seconds:");
+        int seconds = scanner.nextInt();
+
+        System.out.println("Starting countdown...");
+
+        while (seconds > 0) {
+            System.out.println(seconds);
+            seconds--;
+            Thread.sleep(1000); // Waits for 1 second before updating the countdown
+        }
+
+        System.out.println("Time's up!");
+        scanner.close();
+    }
+}
